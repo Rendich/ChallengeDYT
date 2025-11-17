@@ -1,0 +1,20 @@
+trip_id,add_on_id,start_date,end_date,n_days,n_users,place,item,detail
+Mónica_Markus_UDD,,2024-10-24,2024-10-24,1.0,3,Puerto Natales ,Vuelo,SCL - PNT
+Mónica_Markus_UDD,,2024-10-24,2024-10-24,1.0,3,Puerto Natales ,Transporte,Aeropuerto PNT- Hotel Nelson
+Mónica_Markus_UDD,,2024-10-24,2024-10-25,1.0,3,Puerto Natales ,Alojamiento,Hotel Big Sur
+Mónica_Markus_UDD,,2024-10-25,2024-10-25,1.0,3,Torres del Paine,Actividad,Car Tour Torres del Paine
+Mónica_Markus_UDD,,2024-10-25,2024-10-25,1.0,3,Torres del Paine,Transporte,Navegación Pudeto- Paine Grande
+Mónica_Markus_UDD,,2024-10-25,2024-10-26,1.0,3,Torres del Paine,Alojamiento,Paine Grande - Refugio Todo incluido
+Mónica_Markus_UDD,,2024-10-26,2024-10-27,1.0,3,Torres del Paine,Alojamiento,Grey - Refugio Todo Incluido
+Mónica_Markus_UDD,,2024-10-27,2024-10-27,1.0,3,Torres del Paine,Transporte,Bus Puerto Natales- Parque
+Mónica_Markus_UDD,,2024-10-27,2024-10-27,1.0,3,Torres del Paine,Transporte,Navegación Pudeto- Paine Grande
+Mónica_Markus_UDD,,2024-10-27,2024-10-29,2.0,3,Puerto Natales ,Alojamiento,Hotel Big Sur
+Mónica_Markus_UDD,,2024-10-28,2024-10-28,1.0,3,Puerto Natales ,Actividad,Guiado Base Torres Hernán (privado con auto)
+Mónica_Markus_UDD,,2024-10-29,2024-10-30,1.0,3,El Calafate,Alojamiento,Hotel Sierra Nevada
+Mónica_Markus_UDD,,2024-10-30,2024-11-02,3.0,3,El Chaltén ,Alojamiento,Hostería Senderos Temp Baja
+Mónica_Markus_UDD,,2024-10-31,2024-10-31,1.0,3,El Chaltén ,Actividad,Tour Diario Guiado
+Mónica_Markus_UDD,,2024-11-01,2024-11-01,1.0,3,El Chaltén ,Actividad,Tour Diario Guiado
+Mónica_Markus_UDD,,2024-11-02,2024-11-03,1.0,3,Puerto Natales ,Alojamiento,Hotel Big Sur
+Mónica_Markus_UDD,,2024-11-03,2024-11-03,1.0,3,Puerto Natales ,Vuelo,PNT - SCL
+Mónica_Markus_UDD,,2024-10-25,2024-10-28,3.0,3,Torres del Paine,Actividad,Entradas Parque por más de 3 días
+Mónica_Markus_UDD,,2024-10-29,2024-11-03,5.0,3,Puerto Natales ,Transporte,Arriendo Auto Puerto Natales por 6 días
