@@ -268,7 +268,7 @@ def load_image_index() -> list:
         elif activity == "kayac":
             activity = "kayaking"
 
-        season = metadata.get("season", "")
+        season = metadata.get("season", "january,february,march,april,may,june,july,august,september,october,november,december")
         images.append(
             {
                 "filename": key,
@@ -279,6 +279,7 @@ def load_image_index() -> list:
                 "size": size,
                 "last_modified": last_modified,
                 "season": season,
+                "img_months": season.split(","),
                 "place": place,
                 "region": region,
                 "country": country,
